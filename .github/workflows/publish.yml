@@ -127,7 +127,7 @@ jobs:
       - name: Install gcloud SDK
         # Required by scripts/validate-gcp-secrets.mjs (Gate 1 below).
         # The auth action sets ADC but doesn't install the CLI itself.
-        uses: google-github-actions/setup-gcloud@v2
+        uses: google-github-actions/setup-gcloud@v3
       - name: Fetch NPM_TOKEN from GCP Secret Manager
         id: secrets
         uses: google-github-actions/get-secretmanager-secrets@v3
